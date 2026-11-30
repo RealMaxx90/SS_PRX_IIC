@@ -1,0 +1,59 @@
+:root{
+    --pozadie: #white
+    
+    }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f3f6f9;
+            color: #222;
+            padding: 16px;
+        }
+
+        nav {
+            background-color: #203e5d;
+            padding: 14px;
+            border-radius: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 25px;
+            font-size: 18px;
+        }
+
+        h1 {
+            color: #203e5d;
+            font-size: 38px;
+        }
+
+        #galeria {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .karta {
+            background-color: white;
+            border: 1px solid #cbd5df;
+            border-radius: 13px;
+            padding: 18px;
+            width: 265px;
+            text-align: center;
+        }
+
+        .karta h2 {
+            color: #203e5d;
+        }
+
+        .karta img {
+            border-radius: 10px;
+        }
+
+        #fakty {
+            background-color: white;
+            border: 1px solid #cbd5df;
+            border-radius: 13px;
+            padding: 15px 30px;
+            margin-top: 25px;
+        }
